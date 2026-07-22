@@ -1,0 +1,129 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+body{
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+nav{
+    height: 10vh;
+    background-color: #dadada  ;
+    position: sticky;
+    top: 0px;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    text-align: center  ;
+}
+
+ul{
+    list-style: none;
+    display: flex;    
+}
+
+li{
+    padding: 0px 20px;
+}
+
+#logo img{
+    height: 85px;
+    width: 110px;
+    padding-left: 10px;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+}
+
+.banner{
+    height: 90vh;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    align-items: center ;background-image: url(images/background.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;    
+}
+
+.banner-content{
+    text-align: center;
+
+}
+
+
+.dropdown{
+    position: relative;
+}
+
+.dropdown-menu{
+    list-style: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    display: none;
+    width: 120px;
+    padding: 0;
+}
+
+.dropdown-menu li{
+    padding: 10px;
+}
+
+.dropdown-menu li:hover{
+    background-color: #f2f2f2;
+}
+
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+
+footer {
+    background-color: #1F2937;
+    height: 12vh;
+    color: #ccc;
+    padding: 40px;
+}
+
+footer ul {
+    display: block;
+    list-style: none;
+    padding: 0;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    text-align: center;
+}
+ 
+.footer-box h3 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+footer a{
+    color:#ccc;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: pink;
+}
+
+.social-icons {
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 20px;
+    color: white;
+    background-color: #222;
+    padding: 10px;
+    border-radius: 50%;
+}

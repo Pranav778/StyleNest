@@ -56,6 +56,30 @@ nav a{
 
 }
 
-footer{
-    height: 10vh;
+
+.dropdown{
+    position: relative;
+}
+
+.dropdown-menu{
+    list-style: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    display: none;
+    width: 120px;
+    padding: 0;
+}
+
+.dropdown-menu li{
+    padding: 10px;
+}
+
+.dropdown-menu li:hover{
+    background-color: #f2f2f2;
+}
+
+.dropdown:hover .dropdown-menu{
+    display: block;
 }
