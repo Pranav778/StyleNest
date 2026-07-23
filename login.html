@@ -38,16 +38,17 @@
     <div class="login-box">
         <h2>Login</h2>
 
-        <form>
+        <form onsubmit="login(event)">
 
             <label>Email</label>
-            <input type="email" placeholder="Enter Email">
+            <input type="email" placeholder="Enter Email" id="useremail">
 
             <label>Password</label>
-            <input type="password" placeholder="Enter Password">
+            <input type="password" placeholder="Enter Password" id="password">
 
             <button type="submit">Login</button>
-
+                <p id="error" style="color: red;"></p>
+            
             <p>
                 Don't have an account?
                 <a href="signup.html">Sign Up</a>
@@ -59,5 +60,6 @@
 
 </div>
 
+    <script src="script.js"></script>
 </body>
 </html>
