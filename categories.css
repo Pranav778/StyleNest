@@ -125,3 +125,221 @@ footer a:hover {
     padding: 10px;
     border-radius: 50%;
 }
+
+/* Products Section Styles */
+.products-section {
+    padding: 60px 40px;
+    background-color: #f9f9f9;
+}
+
+.products-section:nth-child(even) {
+    background-color: #fff;
+}
+
+.products-section h1 {
+    text-align: center;
+    color: #1F2937;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.product-image {
+    position: relative;
+    height: 250px;
+    background-color: #f0f0f0;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.discount-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #e91e63;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-info h3 {
+    color: #1F2937;
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+.category {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.original-price {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 0.95rem;
+}
+
+.discounted-price {
+    color: #e91e63;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.add-to-cart {
+    display: inline-block;
+    width: auto;
+    min-width: 180px;
+    padding: 12px 20px;
+    background-color: #1F2937;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    text-align: center;
+}
+
+.add-to-cart:hover {
+    background-color: #e91e63;
+}
+
+/* Coupons Section Styles */
+.coupons-section {
+    padding: 60px 40px;
+    background-color: #fff;
+}
+
+.coupons-section h2 {
+    text-align: center;
+    color: #1F2937;
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+.coupons-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.coupon-card {
+    background: linear-gradient(135deg, #1F2937 0%, #374151 100%);
+    border-radius: 12px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.coupon-card:hover {
+    transform: scale(1.05);
+}
+
+.coupon-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(233, 30, 99, 0.1) 0%, transparent 70%);
+    animation: shimmer 3s infinite;
+}
+
+@keyframes shimmer {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.coupon-code {
+    background-color: #e91e63;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.coupon-details h3 {
+    color: white;
+    margin-bottom: 8px;
+    font-size: 1.3rem;
+}
+
+.coupon-details p {
+    color: #ccc;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.validity {
+    color: #e91e63;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.copy-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: transparent;
+    color: #e91e63;
+    border: 2px solid #e91e63;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.copy-btn:hover {
+    background-color: #e91e63;
+    color: white;
+}
